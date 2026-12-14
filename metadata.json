@@ -1,0 +1,6 @@
+{
+  "name": "Cadence Task Workspace",
+  "description": "Full-stack real-time task management application with role-based authentication, live WebSocket synchronization, and responsive list and board views.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
